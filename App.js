@@ -49,8 +49,6 @@
 
 
 
-import React from "react";
-
 function UserProfile() {
   function getUserInfo(name, age) {
     return `User ${name} is ${age} years old.`;
